@@ -1,5 +1,6 @@
-# Led-control-using-Arduino
-
+<img width="1577" height="911" alt="image" src="https://github.com/user-attachments/assets/a7df8869-5b02-4746-9109-64f17cc51f08" /># Led-control-using-Arduino
+# NAME: L JESSICA EFFROSINI
+# REG NO: 212224110026
 ## AIM
 To design and implement a system for LED control using an Arduino microcontroller and a push button.
 
@@ -58,9 +59,33 @@ Emergency Signaling System </br>
 Weighing Machines </br>
 
 ## CIRCUIT DIAGRAM
+<img width="1881" height="978" alt="image" src="https://github.com/user-attachments/assets/18850fe2-94fe-4082-af5a-3aa4d0058b1f" />
 
 ## PROGRAM
+```
+int led = 7;
+int sw1 = 2;
+
+void setup() 
+{
+  pinMode(7,OUTPUT);  
+  pinMode(2,INPUT);
+}
+
+void loop() 
+{
+  digitalWrite(7,HIGH);
+  delay(1500);
+  digitalWrite(7,LOW);
+  delay(1500);
+}
+
+```
 
 ## OUTPUT
+# ON 
+<img width="1577" height="911" alt="image" src="https://github.com/user-attachments/assets/89bad8a1-8e30-4826-87a5-25815b70b6e8" />
+# OFF
+<img width="1577" height="913" alt="image" src="https://github.com/user-attachments/assets/030a8210-1894-4612-ac5f-249402542ba9" />
 
 ## RESULT
