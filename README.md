@@ -63,22 +63,31 @@ Weighing Machines </br>
 
 ## PROGRAM
 ```
-int led = 7;
-int sw1 = 2;
+const int buttonPin = 2;     // the number of the pushbutton pin
+const int ledPin =  13;   
 
-void setup() 
-{
-  pinMode(7,OUTPUT);  
-  pinMode(2,INPUT);
+
+int buttonState = 0;  
+
+
+void setup() {
+  pinMode(ledPin, OUTPUT);
+  pinMode(buttonPin, INPUT);
+
+
 }
 
-void loop() 
-{
-  digitalWrite(7,HIGH);
-  delay(1500);
-  digitalWrite(7,LOW);
-  delay(1500);
+
+void loop() {
+ buttonState = digitalRead(buttonPin);
+  if (buttonState == HIGH) {
+    digitalWrite(ledPin, HIGH);
+  } 
+  else {
+    digitalWrite(ledPin, LOW);
+  }
 }
+
 
 ```
 
